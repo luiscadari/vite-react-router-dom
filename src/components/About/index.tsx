@@ -1,5 +1,13 @@
-import './style.css';
+import { useLocation } from "react-router-dom";
+import "./style.css";
 
 export default function About() {
-    return <h1>About Page</h1>;
+  const location = useLocation();
+  const { state } = location;
+  return (
+    <>
+      <h1>About Page</h1>
+      <p>{state.toString()}</p>
+    </>
+  );
 }
